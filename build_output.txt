@@ -1,0 +1,24 @@
+﻿
+> pehlapaycheck-web@1.0.0 build
+> next build
+
+node.exe : 'next' is not 
+recognized as an internal 
+or external command,
+At C:\Program 
+Files\nodejs\npm.ps1:29 
+char:3
++   & $NODE_EXE 
+$NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+    + CategoryInfo         
+     : NotSpecified: ('ne  
+  xt' is not r...ternal    
+ command,:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+operable program or batch 
+file.

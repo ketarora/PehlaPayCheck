@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.venv/
+node_modules/
+frontend/.next/
+frontend/node_modules/
+*.egg-info/
+dist/
+build/
+pgdata/
