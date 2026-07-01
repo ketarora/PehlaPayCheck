@@ -307,7 +307,7 @@ export function Wizard() {
                 <div className="mt-6 rounded-2xl border-2 border-red-200 bg-red-50 px-5 py-4">
                   <p className="text-body-sm font-semibold text-red-800">{error}</p>
                   <p className="mt-1 text-body-sm text-red-600">
-                    Make sure the API is running at http://127.0.0.1:8000
+                    Check your network connection and verify Vercel environment variables.
                   </p>
                 </div>
               )}
