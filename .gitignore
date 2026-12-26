@@ -10,3 +10,5 @@ frontend/node_modules/
 dist/
 build/
 pgdata/
+
+build_output.txt
